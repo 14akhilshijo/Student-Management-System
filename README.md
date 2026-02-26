@@ -41,4 +41,50 @@ Statistics Dashboard including:
 1. Install MySQL using XAMPP or MySQL Workbench.  
 2. Start the MySQL server.  
 3. Open the MySQL terminal or Workbench.  
-4. Run the following command to create the database and table:
+4. Import the `student.sql` file:
+   ```sql
+   source student.sql;
+   ```
+   Or copy and paste the SQL commands from `student.sql` into MySQL.
+
+## **How to Run the Project**
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/14akhilshijo/Student-Management-System.git
+   cd Student-Management-System
+   ```
+
+2. **Set up the database:**
+   - Start MySQL server
+   - Import `student.sql` file as shown above
+
+3. **Update database credentials:**
+   - Open `DatabaseConnection.java`
+   - Update username and password if needed (default: root/root)
+
+4. **Compile and run:**
+   ```bash
+   javac -cp ".;lib/mysql-connector-j-9.6.0.jar" *.java
+   java -cp ".;lib/mysql-connector-j-9.6.0.jar" Main
+   ```
+
+5. **Login credentials:**
+   - Username: `admin`
+   - Password: `admin123`
+
+## **Project Structure**
+
+```
+Student-Management-System/
+├── Main.java                  # Entry point
+├── UI.java                    # User interface
+├── AdminService.java          # Business logic
+├── StudentDAO.java            # Database operations
+├── DatabaseConnection.java    # DB connection
+├── Student.java               # Student model
+├── student.sql                # Database setup
+├── lib/
+│   └── mysql-connector-j-9.6.0.jar
+└── README.md
+```
